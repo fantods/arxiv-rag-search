@@ -12,6 +12,16 @@ curl -L -o ~/Downloads/arxiv.zip\
   https://www.kaggle.com/api/v1/datasets/download/Cornell-University/arxiv
 ```
 
+
+We fetch the embedding model and language model here with ollama
+
+```
+ollama pull hf.co/CompendiumLabs/bge-base-en-v1.5-gguf
+ollama pull hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF
+
+```
+
+
 ## Components
 
 - React frontend to search
@@ -28,3 +38,6 @@ curl -L -o ~/Downloads/arxiv.zip\
 
 
 ## Frontend
+
+`cd frontend && npm run dev`
+```
