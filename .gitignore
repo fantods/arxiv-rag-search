@@ -70,4 +70,15 @@ Thumbs.db
 
 # arXiv files
 arxiv-metadata-oai-snapshot.json
-arxiv.db
+*.json.gz
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+faiss_index/
+*.index
+
+# Cache
+.ruff_cache/
