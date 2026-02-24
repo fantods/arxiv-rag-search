@@ -65,7 +65,12 @@ function App() {
             <h2>Sources</h2>
             {result.sources.map((source, idx) => (
               <div key={idx} className="source-card">
-                <h3>{source.id}</h3>
+                <h3>
+                  <a href={source.url} target="_blank" rel="noopener noreferrer">
+                    {source.id}
+                  </a>
+                </h3>
+                <p className="title">{source.title}</p>
                 <p className="authors">{source.authors}</p>
                 <p className="categories">{source.categories}</p>
                 <p className="abstract">{source.abstract}</p>

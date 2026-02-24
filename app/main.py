@@ -36,6 +36,7 @@ class SearchResult(BaseModel):
     authors: str
     categories: str
     distance: float
+    url: str
 
 
 class RAGResponse(BaseModel):
@@ -96,6 +97,7 @@ def search(search_query: SearchQuery) -> RAGResponse:
                 distance=results["distances"][0][i]
                 if results.get("distances")
                 else 0.0,
+                url=f"https://arxiv.org/abs/{doc_id}",
             )
         )
 

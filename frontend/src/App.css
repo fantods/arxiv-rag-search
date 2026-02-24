@@ -76,7 +76,21 @@ h1 {
 .source-card h3 {
   margin: 0 0 0.5rem 0;
   font-size: 1rem;
+}
+
+.source-card h3 a {
   color: #646cff;
+  text-decoration: none;
+}
+
+.source-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0.25rem 0;
 }
 
 .authors {
